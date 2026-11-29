@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "gerado_em": "2026-11-28T19:15-03:00",
+ "gerado_em": "2026-11-28T23:16-03:00",
  "data_base": "2026-11-28",
  "data_alvo": "2026-11-29",
  "probabilidade": 0.143,
  "categoria": "Improvável",
  "limiar": 0.34,
  "vai_chover": false,
- "oficial": false,
- "horas_medidas_hoje": 19,
+ "oficial": true,
+ "horas_medidas_hoje": 23,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "chuva_mm": 0.0,
@@ -18,18 +18,18 @@
   "temp_max_c": 30.4
  },
  "condicoes_hoje": {
-  "chuva_mm": 3.2,
+  "chuva_mm": 0.2,
   "chuva_acum_7d_mm": 34.8,
   "chuva_acum_30d_mm": 124.8,
   "dias_medidos_7d": 6,
   "dias_sem_chuva": 0.0,
-  "umid_media_pct": 84.0,
+  "umid_media_pct": 86.0,
   "temp_max_c": 27.8
  },
  "observacoes": {
-  "fonte_hoje": "misto",
-  "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-11-28 22:00:00"
+  "fonte_hoje": "INMET",
+  "dias_inmet_30d": 30,
+  "ultima_medicao_utc": "2026-11-29 02:00:00"
  },
  "horario_amanha": [
   {
@@ -271,10 +271,10 @@
   },
   {
    "data": "2026-11-28",
-   "chuva_mm": 3.2,
-   "fonte": "JMA",
+   "chuva_mm": 0.2,
+   "fonte": "INMET",
    "temp_max_c": 27.8,
-   "umid_media_pct": 84.0
+   "umid_media_pct": 86.0
   }
  ],
  "features_ausentes": 0,
