@@ -275,7 +275,9 @@
   "probabilidade": 0.143,
   "limiar": 0.34,
   "jma_chuva_mm": 0.0,
-  "gerado_em": "2026-11-28T23:16-03:00"
+  "gerado_em": "2026-11-28T23:16-03:00",
+  "chuva_obs_mm": 0.4,
+  "choveu": false
  },
  {
   "data_alvo": "2026-11-30",
@@ -283,5 +285,13 @@
   "limiar": 0.34,
   "jma_chuva_mm": 12.2,
   "gerado_em": "2026-11-29T23:16-03:00"
+ },
+ {
+  "data_alvo": "2026-12-01",
+  "probabilidade": 0.187,
+  "limiar": 0.34,
+  "jma_chuva_mm": 0.6,
+  "gerado_em": "2026-11-30T03:16-03:00",
+  "previa": true
  }
 ]
