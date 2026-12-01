@@ -288,9 +288,9 @@
  },
  {
   "data_alvo": "2026-12-01",
-  "probabilidade": 0.187,
+  "probabilidade": 0.548,
   "limiar": 0.34,
-  "jma_chuva_mm": 0.6,
-  "gerado_em": "2026-11-30T19:16-03:00"
+  "jma_chuva_mm": 11.4,
+  "gerado_em": "2026-11-30T23:17-03:00"
  }
 ]
