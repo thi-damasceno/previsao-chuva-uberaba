@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-02T03:16-03:00",
+ "gerado_em": "2026-12-02T07:16-03:00",
  "data_base": "2026-12-02",
  "data_alvo": "2026-12-03",
  "probabilidade": 0.827,
@@ -8,7 +8,7 @@
  "limiar": 0.34,
  "vai_chover": true,
  "oficial": false,
- "horas_medidas_hoje": 3,
+ "horas_medidas_hoje": 7,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "chuva_mm": 19.2,
@@ -29,7 +29,7 @@
  "observacoes": {
   "fonte_hoje": "JMA",
   "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-12-02 06:00:00"
+  "ultima_medicao_utc": "2026-12-02 10:00:00"
  },
  "horario_amanha": [
   {
