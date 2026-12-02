@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-02T11:22-03:00",
+ "gerado_em": "2026-12-02T15:16-03:00",
  "data_base": "2026-12-02",
  "data_alvo": "2026-12-03",
  "probabilidade": 0.827,
@@ -8,23 +8,23 @@
  "limiar": 0.34,
  "vai_chover": true,
  "oficial": false,
- "horas_medidas_hoje": 11,
+ "horas_medidas_hoje": 15,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "rodada_usada": "previous_day1",
   "horas_previous_day1": 24,
-  "chuva_mm_previous_day1": 19.2,
-  "chuva_mm_rodada_recente": 19.2,
-  "chuva_mm": 19.2,
+  "chuva_mm_previous_day1": 19.3,
+  "chuva_mm_rodada_recente": 19.3,
+  "chuva_mm": 19.3,
   "horas_chuva": 12.0,
   "nuvens_pct": 75.0,
   "umid_pct": 89.0,
   "temp_max_c": 26.7
  },
  "condicoes_hoje": {
-  "chuva_mm": 2.4,
-  "chuva_acum_7d_mm": 7.0,
-  "chuva_acum_30d_mm": 121.0,
+  "chuva_mm": 2.3,
+  "chuva_acum_7d_mm": 7.6,
+  "chuva_acum_30d_mm": 121.6,
   "dias_medidos_7d": 6,
   "dias_sem_chuva": 4.0,
   "umid_media_pct": 78.0,
@@ -33,30 +33,30 @@
  "observacoes": {
   "fonte_hoje": "JMA",
   "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-12-02 14:00:00"
+  "ultima_medicao_utc": "2026-12-02 18:00:00"
  },
  "horario_amanha": [
   {
    "hora": "00:00",
-   "chuva_mm": 0.0,
+   "chuva_mm": 0.02,
    "nuvens_pct": 79.0,
    "temp_c": 21.9
   },
   {
    "hora": "01:00",
-   "chuva_mm": 0.0,
+   "chuva_mm": 0.02,
    "nuvens_pct": 76.0,
    "temp_c": 21.6
   },
   {
    "hora": "02:00",
-   "chuva_mm": 0.0,
+   "chuva_mm": 0.02,
    "nuvens_pct": 72.0,
    "temp_c": 21.6
   },
   {
    "hora": "03:00",
-   "chuva_mm": 0.0,
+   "chuva_mm": 0.02,
    "nuvens_pct": 68.0,
    "temp_c": 21.7
   },
@@ -170,13 +170,13 @@
   },
   {
    "hora": "22:00",
-   "chuva_mm": 0.0,
+   "chuva_mm": 0.02,
    "nuvens_pct": 84.0,
    "temp_c": 22.8
   },
   {
    "hora": "23:00",
-   "chuva_mm": 0.0,
+   "chuva_mm": 0.02,
    "nuvens_pct": 81.0,
    "temp_c": 22.4
   }
@@ -275,7 +275,7 @@
   },
   {
    "data": "2026-12-02",
-   "chuva_mm": 2.4,
+   "chuva_mm": 2.3,
    "fonte": "JMA",
    "temp_max_c": 32.0,
    "umid_media_pct": 78.0
