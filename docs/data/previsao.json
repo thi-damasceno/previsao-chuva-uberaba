@@ -1,184 +1,184 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-04T16:14-03:00",
+ "gerado_em": "2026-12-04T19:17-03:00",
  "data_base": "2026-12-04",
  "data_alvo": "2026-12-05",
- "probabilidade": 0.71,
- "categoria": "Provável",
+ "probabilidade": 0.827,
+ "categoria": "Muito provável",
  "limiar": 0.34,
  "vai_chover": true,
  "oficial": false,
- "horas_medidas_hoje": 16,
+ "horas_medidas_hoje": 19,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "rodada_usada": "previous_day1",
   "horas_previous_day1": 24,
-  "chuva_mm_previous_day1": 18.3,
-  "chuva_mm_rodada_recente": 18.3,
-  "chuva_mm": 18.3,
-  "horas_chuva": 18.0,
-  "nuvens_pct": 84.0,
-  "umid_pct": 89.0,
-  "temp_max_c": 24.4
+  "chuva_mm_previous_day1": 17.9,
+  "chuva_mm_rodada_recente": 17.8,
+  "chuva_mm": 17.9,
+  "horas_chuva": 16.0,
+  "nuvens_pct": 88.0,
+  "umid_pct": 87.0,
+  "temp_max_c": 24.7
  },
  "condicoes_hoje": {
   "chuva_mm": 16.6,
-  "chuva_acum_7d_mm": 6.6,
-  "chuva_acum_30d_mm": 126.4,
+  "chuva_acum_7d_mm": 8.2,
+  "chuva_acum_30d_mm": 128.0,
   "dias_medidos_7d": 6,
   "dias_sem_chuva": 1.0,
-  "umid_media_pct": 90.0,
-  "temp_max_c": 28.6
+  "umid_media_pct": 88.0,
+  "temp_max_c": 31.8
  },
  "observacoes": {
-  "fonte_hoje": "JMA",
+  "fonte_hoje": "misto",
   "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-12-04 19:00:00"
+  "ultima_medicao_utc": "2026-12-04 22:00:00"
  },
  "horario_amanha": [
   {
    "hora": "00:00",
-   "chuva_mm": 0.28,
-   "nuvens_pct": 66.0,
-   "temp_c": 21.9
+   "chuva_mm": 0.25,
+   "nuvens_pct": 76.0,
+   "temp_c": 22.0
   },
   {
    "hora": "01:00",
-   "chuva_mm": 0.28,
-   "nuvens_pct": 69.0,
-   "temp_c": 21.7
+   "chuva_mm": 0.25,
+   "nuvens_pct": 81.0,
+   "temp_c": 21.8
   },
   {
    "hora": "02:00",
-   "chuva_mm": 0.28,
-   "nuvens_pct": 71.0,
-   "temp_c": 21.6
+   "chuva_mm": 0.25,
+   "nuvens_pct": 86.0,
+   "temp_c": 21.7
   },
   {
    "hora": "03:00",
-   "chuva_mm": 0.28,
-   "nuvens_pct": 73.0,
-   "temp_c": 21.6
+   "chuva_mm": 0.25,
+   "nuvens_pct": 89.0,
+   "temp_c": 21.7
   },
   {
    "hora": "04:00",
    "chuva_mm": 0.02,
-   "nuvens_pct": 73.0,
-   "temp_c": 21.9
+   "nuvens_pct": 91.0,
+   "temp_c": 22.0
   },
   {
    "hora": "05:00",
    "chuva_mm": 0.02,
-   "nuvens_pct": 73.0,
-   "temp_c": 22.3
+   "nuvens_pct": 92.0,
+   "temp_c": 22.5
   },
   {
    "hora": "06:00",
    "chuva_mm": 0.02,
-   "nuvens_pct": 72.0,
-   "temp_c": 22.9
+   "nuvens_pct": 93.0,
+   "temp_c": 23.1
   },
   {
    "hora": "07:00",
    "chuva_mm": 0.02,
-   "nuvens_pct": 71.0,
-   "temp_c": 23.5
+   "nuvens_pct": 93.0,
+   "temp_c": 23.8
   },
   {
    "hora": "08:00",
    "chuva_mm": 0.02,
-   "nuvens_pct": 71.0,
-   "temp_c": 24.0
+   "nuvens_pct": 93.0,
+   "temp_c": 24.3
   },
   {
    "hora": "09:00",
    "chuva_mm": 0.02,
-   "nuvens_pct": 72.0,
-   "temp_c": 24.3
+   "nuvens_pct": 94.0,
+   "temp_c": 24.6
   },
   {
    "hora": "10:00",
-   "chuva_mm": 1.22,
-   "nuvens_pct": 75.0,
-   "temp_c": 24.4
+   "chuva_mm": 1.88,
+   "nuvens_pct": 95.0,
+   "temp_c": 24.7
   },
   {
    "hora": "11:00",
-   "chuva_mm": 1.22,
-   "nuvens_pct": 80.0,
-   "temp_c": 24.4
+   "chuva_mm": 1.88,
+   "nuvens_pct": 96.0,
+   "temp_c": 24.7
   },
   {
    "hora": "12:00",
-   "chuva_mm": 1.22,
-   "nuvens_pct": 86.0,
-   "temp_c": 24.3
+   "chuva_mm": 1.88,
+   "nuvens_pct": 97.0,
+   "temp_c": 24.5
   },
   {
    "hora": "13:00",
-   "chuva_mm": 1.22,
-   "nuvens_pct": 92.0,
-   "temp_c": 24.1
+   "chuva_mm": 1.88,
+   "nuvens_pct": 98.0,
+   "temp_c": 24.3
   },
   {
    "hora": "14:00",
-   "chuva_mm": 1.22,
-   "nuvens_pct": 97.0,
-   "temp_c": 23.9
+   "chuva_mm": 1.88,
+   "nuvens_pct": 98.0,
+   "temp_c": 24.0
   },
   {
    "hora": "15:00",
-   "chuva_mm": 1.22,
-   "nuvens_pct": 100.0,
-   "temp_c": 23.7
+   "chuva_mm": 1.88,
+   "nuvens_pct": 98.0,
+   "temp_c": 23.8
   },
   {
    "hora": "16:00",
-   "chuva_mm": 1.42,
-   "nuvens_pct": 100.0,
-   "temp_c": 23.4
+   "chuva_mm": 0.88,
+   "nuvens_pct": 97.0,
+   "temp_c": 23.5
   },
   {
    "hora": "17:00",
-   "chuva_mm": 1.42,
-   "nuvens_pct": 100.0,
-   "temp_c": 23.0
+   "chuva_mm": 0.88,
+   "nuvens_pct": 96.0,
+   "temp_c": 23.2
   },
   {
    "hora": "18:00",
-   "chuva_mm": 1.42,
-   "nuvens_pct": 100.0,
-   "temp_c": 22.6
+   "chuva_mm": 0.88,
+   "nuvens_pct": 94.0,
+   "temp_c": 22.9
   },
   {
    "hora": "19:00",
-   "chuva_mm": 1.42,
-   "nuvens_pct": 98.0,
-   "temp_c": 22.1
+   "chuva_mm": 0.88,
+   "nuvens_pct": 93.0,
+   "temp_c": 22.6
   },
   {
    "hora": "20:00",
-   "chuva_mm": 1.42,
-   "nuvens_pct": 97.0,
-   "temp_c": 21.7
+   "chuva_mm": 0.88,
+   "nuvens_pct": 91.0,
+   "temp_c": 22.3
   },
   {
    "hora": "21:00",
-   "chuva_mm": 1.42,
-   "nuvens_pct": 96.0,
-   "temp_c": 21.4
+   "chuva_mm": 0.88,
+   "nuvens_pct": 91.0,
+   "temp_c": 22.0
   },
   {
    "hora": "22:00",
-   "chuva_mm": 0.63,
-   "nuvens_pct": 96.0,
-   "temp_c": 21.1
+   "chuva_mm": 0.07,
+   "nuvens_pct": 92.0,
+   "temp_c": 21.7
   },
   {
    "hora": "23:00",
-   "chuva_mm": 0.63,
-   "nuvens_pct": 96.0,
-   "temp_c": 20.8
+   "chuva_mm": 0.07,
+   "nuvens_pct": 93.0,
+   "temp_c": 21.4
   }
  ],
  "ultimos_dias": [
@@ -277,11 +277,11 @@
    "data": "2026-12-04",
    "chuva_mm": 16.6,
    "fonte": "JMA",
-   "temp_max_c": 28.6,
-   "umid_media_pct": 90.0
+   "temp_max_c": 31.8,
+   "umid_media_pct": 88.0
   }
  ],
- "features_ausentes": 1,
+ "features_ausentes": 0,
  "modelo": {
   "treinado_ate": "2026-06-29",
   "fonte": "INMET A568 (medições) + JMA GSM via Open-Meteo (previsão para amanhã)"
