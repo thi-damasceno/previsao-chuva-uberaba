@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-04T19:17-03:00",
+ "gerado_em": "2026-12-04T23:16-03:00",
  "data_base": "2026-12-04",
  "data_alvo": "2026-12-05",
  "probabilidade": 0.827,
@@ -23,8 +23,8 @@
  },
  "condicoes_hoje": {
   "chuva_mm": 16.6,
-  "chuva_acum_7d_mm": 8.2,
-  "chuva_acum_30d_mm": 128.0,
+  "chuva_acum_7d_mm": 8.4,
+  "chuva_acum_30d_mm": 128.2,
   "dias_medidos_7d": 6,
   "dias_sem_chuva": 1.0,
   "umid_media_pct": 88.0,
@@ -33,7 +33,7 @@
  "observacoes": {
   "fonte_hoje": "misto",
   "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-12-04 22:00:00"
+  "ultima_medicao_utc": "2026-12-05 00:00:00"
  },
  "horario_amanha": [
   {
