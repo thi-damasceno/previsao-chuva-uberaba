@@ -343,13 +343,13 @@
  },
  {
   "data_alvo": "2026-12-06",
-  "probabilidade": 0.504,
+  "probabilidade": 0.412,
   "limiar": 0.34,
-  "jma_chuva_mm": 2.0,
+  "jma_chuva_mm": 2.1,
   "rodada_nwp": "previous_day1",
-  "jma_prev1_mm": 2.0,
-  "jma_recente_mm": 2.0,
-  "gerado_em": "2026-12-05T11:16-03:00",
+  "jma_prev1_mm": 2.1,
+  "jma_recente_mm": 2.1,
+  "gerado_em": "2026-12-05T12:47-03:00",
   "previa": true
  }
 ]
