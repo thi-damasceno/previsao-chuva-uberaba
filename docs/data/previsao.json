@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-05T12:47-03:00",
+ "gerado_em": "2026-12-05T15:16-03:00",
  "data_base": "2026-12-05",
  "data_alvo": "2026-12-06",
  "probabilidade": 0.412,
@@ -8,7 +8,7 @@
  "limiar": 0.34,
  "vai_chover": true,
  "oficial": false,
- "horas_medidas_hoje": 13,
+ "horas_medidas_hoje": 16,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "rodada_usada": "previous_day1",
@@ -33,7 +33,7 @@
  "observacoes": {
   "fonte_hoje": "JMA",
   "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-12-05 15:00:00"
+  "ultima_medicao_utc": "2026-12-05 18:00:00"
  },
  "horario_amanha": [
   {
