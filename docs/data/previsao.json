@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-05T19:16-03:00",
+ "gerado_em": "2026-12-05T21:14-03:00",
  "data_base": "2026-12-05",
  "data_alvo": "2026-12-06",
- "probabilidade": 0.412,
+ "probabilidade": 0.504,
  "categoria": "Possível",
  "limiar": 0.34,
  "vai_chover": true,
- "oficial": false,
- "horas_medidas_hoje": 16,
+ "oficial": true,
+ "horas_medidas_hoje": 21,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "rodada_usada": "previous_day1",
@@ -22,18 +22,18 @@
   "temp_max_c": 25.3
  },
  "condicoes_hoje": {
-  "chuva_mm": 28.6,
-  "chuva_acum_7d_mm": 8.4,
-  "chuva_acum_30d_mm": 128.4,
+  "chuva_mm": 2.4,
+  "chuva_acum_7d_mm": 10.6,
+  "chuva_acum_30d_mm": 130.6,
   "dias_medidos_7d": 6,
   "dias_sem_chuva": 0.0,
   "umid_media_pct": 95.0,
-  "temp_max_c": 26.8
+  "temp_max_c": 25.6
  },
  "observacoes": {
-  "fonte_hoje": "JMA",
-  "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-12-05 18:00:00"
+  "fonte_hoje": "INMET",
+  "dias_inmet_30d": 30,
+  "ultima_medicao_utc": "2026-12-05 23:00:00"
  },
  "horario_amanha": [
   {
@@ -275,13 +275,13 @@
   },
   {
    "data": "2026-12-05",
-   "chuva_mm": 28.6,
-   "fonte": "JMA",
-   "temp_max_c": 26.8,
+   "chuva_mm": 2.4,
+   "fonte": "INMET",
+   "temp_max_c": 25.6,
    "umid_media_pct": 95.0
   }
  ],
- "features_ausentes": 1,
+ "features_ausentes": 0,
  "modelo": {
   "treinado_ate": "2026-06-29",
   "fonte": "INMET A568 (medições) + JMA GSM via Open-Meteo (previsão para amanhã)"
