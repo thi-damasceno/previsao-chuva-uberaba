@@ -357,11 +357,11 @@
   "data_alvo": "2026-12-07",
   "probabilidade": 0.71,
   "limiar": 0.34,
-  "jma_chuva_mm": 7.0,
+  "jma_chuva_mm": 7.1,
   "rodada_nwp": "previous_day1",
-  "jma_prev1_mm": 7.0,
-  "jma_recente_mm": 7.0,
-  "gerado_em": "2026-12-06T11:15-03:00",
+  "jma_prev1_mm": 7.1,
+  "jma_recente_mm": 7.1,
+  "gerado_em": "2026-12-06T15:16-03:00",
   "previa": true
  }
 ]
