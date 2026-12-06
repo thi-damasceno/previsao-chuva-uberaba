@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-06T07:16-03:00",
+ "gerado_em": "2026-12-06T11:15-03:00",
  "data_base": "2026-12-06",
  "data_alvo": "2026-12-07",
  "probabilidade": 0.71,
@@ -8,7 +8,7 @@
  "limiar": 0.34,
  "vai_chover": true,
  "oficial": false,
- "horas_medidas_hoje": 8,
+ "horas_medidas_hoje": 12,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "rodada_usada": "previous_day1",
@@ -23,8 +23,8 @@
  },
  "condicoes_hoje": {
   "chuva_mm": 5.7,
-  "chuva_acum_7d_mm": 12.4,
-  "chuva_acum_30d_mm": 131.0,
+  "chuva_acum_7d_mm": 13.0,
+  "chuva_acum_30d_mm": 131.6,
   "dias_medidos_7d": 6,
   "dias_sem_chuva": 0.0,
   "umid_media_pct": 78.0,
@@ -33,7 +33,7 @@
  "observacoes": {
   "fonte_hoje": "JMA",
   "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-12-06 10:00:00"
+  "ultima_medicao_utc": "2026-12-06 14:00:00"
  },
  "horario_amanha": [
   {
