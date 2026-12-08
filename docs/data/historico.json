@@ -379,13 +379,13 @@
  },
  {
   "data_alvo": "2026-12-09",
-  "probabilidade": 0.504,
+  "probabilidade": 0.568,
   "limiar": 0.34,
-  "jma_chuva_mm": 4.8,
+  "jma_chuva_mm": 8.2,
   "rodada_nwp": "previous_day1",
-  "jma_prev1_mm": 4.8,
-  "jma_recente_mm": 4.8,
-  "gerado_em": "2026-12-08T04:46-03:00",
+  "jma_prev1_mm": 8.2,
+  "jma_recente_mm": 8.2,
+  "gerado_em": "2026-12-08T07:17-03:00",
   "previa": true
  }
 ]
