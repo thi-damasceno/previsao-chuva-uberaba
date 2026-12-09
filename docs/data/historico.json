@@ -393,11 +393,11 @@
   "data_alvo": "2026-12-10",
   "probabilidade": 0.827,
   "limiar": 0.34,
-  "jma_chuva_mm": 16.1,
+  "jma_chuva_mm": 11.8,
   "rodada_nwp": "previous_day1",
-  "jma_prev1_mm": 16.1,
-  "jma_recente_mm": 16.1,
-  "gerado_em": "2026-12-09T15:16-03:00",
+  "jma_prev1_mm": 11.8,
+  "jma_recente_mm": 12.3,
+  "gerado_em": "2026-12-09T19:16-03:00",
   "previa": true
  }
 ]
