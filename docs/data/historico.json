@@ -402,13 +402,13 @@
  },
  {
   "data_alvo": "2026-12-11",
-  "probabilidade": 0.504,
+  "probabilidade": 0.827,
   "limiar": 0.34,
-  "jma_chuva_mm": 2.2,
+  "jma_chuva_mm": 7.4,
   "rodada_nwp": "previous_day1",
-  "jma_prev1_mm": 2.2,
-  "jma_recente_mm": 2.2,
-  "gerado_em": "2026-12-10T03:16-03:00",
+  "jma_prev1_mm": 7.4,
+  "jma_recente_mm": 7.4,
+  "gerado_em": "2026-12-10T07:17-03:00",
   "previa": true
  }
 ]
