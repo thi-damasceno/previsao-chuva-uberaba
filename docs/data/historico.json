@@ -387,7 +387,9 @@
   "rodada_nwp": "previous_day1",
   "jma_prev1_mm": 4.4,
   "jma_recente_mm": 4.4,
-  "gerado_em": "2026-12-08T23:16-03:00"
+  "gerado_em": "2026-12-08T23:16-03:00",
+  "chuva_obs_mm": 14.0,
+  "choveu": true
  },
  {
   "data_alvo": "2026-12-10",
@@ -408,6 +410,6 @@
   "rodada_nwp": "previous_day1",
   "jma_prev1_mm": 11.8,
   "jma_recente_mm": 11.1,
-  "gerado_em": "2026-12-10T19:17-03:00"
+  "gerado_em": "2026-12-10T23:16-03:00"
  }
 ]
