@@ -1,184 +1,184 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-12T03:16-03:00",
+ "gerado_em": "2026-12-12T07:17-03:00",
  "data_base": "2026-12-12",
  "data_alvo": "2026-12-13",
- "probabilidade": 0.85,
- "categoria": "Muito provável",
+ "probabilidade": 0.222,
+ "categoria": "Pouco provável",
  "limiar": 0.34,
- "vai_chover": true,
+ "vai_chover": false,
  "oficial": false,
- "horas_medidas_hoje": 4,
+ "horas_medidas_hoje": 8,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "rodada_usada": "previous_day1",
   "horas_previous_day1": 24,
-  "chuva_mm_previous_day1": 16.0,
-  "chuva_mm_rodada_recente": 16.0,
-  "chuva_mm": 16.0,
-  "horas_chuva": 12.0,
-  "nuvens_pct": 70.0,
-  "umid_pct": 87.0,
-  "temp_max_c": 27.0
+  "chuva_mm_previous_day1": 0.1,
+  "chuva_mm_rodada_recente": 0.1,
+  "chuva_mm": 0.1,
+  "horas_chuva": 0.0,
+  "nuvens_pct": 44.0,
+  "umid_pct": 79.0,
+  "temp_max_c": 29.4
  },
  "condicoes_hoje": {
-  "chuva_mm": 9.7,
-  "chuva_acum_7d_mm": 102.8,
-  "chuva_acum_30d_mm": 178.4,
+  "chuva_mm": 3.5,
+  "chuva_acum_7d_mm": 108.4,
+  "chuva_acum_30d_mm": 184.0,
   "dias_medidos_7d": 6,
   "dias_sem_chuva": 1.0,
-  "umid_media_pct": 91.0,
+  "umid_media_pct": 89.0,
   "temp_max_c": 29.8
  },
  "observacoes": {
   "fonte_hoje": "JMA",
   "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-12-12 06:00:00"
+  "ultima_medicao_utc": "2026-12-12 10:00:00"
  },
  "horario_amanha": [
   {
    "hora": "00:00",
-   "chuva_mm": 0.02,
+   "chuva_mm": 0.0,
    "nuvens_pct": 61.0,
-   "temp_c": 22.7
+   "temp_c": 22.8
   },
   {
    "hora": "01:00",
-   "chuva_mm": 0.02,
-   "nuvens_pct": 56.0,
-   "temp_c": 22.5
-  },
-  {
-   "hora": "02:00",
-   "chuva_mm": 0.02,
-   "nuvens_pct": 53.0,
+   "chuva_mm": 0.0,
+   "nuvens_pct": 57.0,
    "temp_c": 22.4
   },
   {
+   "hora": "02:00",
+   "chuva_mm": 0.0,
+   "nuvens_pct": 54.0,
+   "temp_c": 22.2
+  },
+  {
    "hora": "03:00",
-   "chuva_mm": 0.02,
-   "nuvens_pct": 51.0,
-   "temp_c": 22.5
+   "chuva_mm": 0.0,
+   "nuvens_pct": 53.0,
+   "temp_c": 22.3
   },
   {
    "hora": "04:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 52.0,
-   "temp_c": 22.8
+   "nuvens_pct": 54.0,
+   "temp_c": 22.6
   },
   {
    "hora": "05:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 55.0,
-   "temp_c": 23.4
+   "nuvens_pct": 58.0,
+   "temp_c": 23.2
   },
   {
    "hora": "06:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 59.0,
-   "temp_c": 24.1
+   "nuvens_pct": 62.0,
+   "temp_c": 24.0
   },
   {
    "hora": "07:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 63.0,
+   "nuvens_pct": 65.0,
    "temp_c": 24.9
   },
   {
    "hora": "08:00",
    "chuva_mm": 0.0,
    "nuvens_pct": 67.0,
-   "temp_c": 25.6
+   "temp_c": 25.7
   },
   {
    "hora": "09:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 71.0,
-   "temp_c": 26.1
-  },
-  {
-   "hora": "10:00",
-   "chuva_mm": 1.3,
-   "nuvens_pct": 74.0,
+   "nuvens_pct": 65.0,
    "temp_c": 26.4
   },
   {
+   "hora": "10:00",
+   "chuva_mm": 0.02,
+   "nuvens_pct": 58.0,
+   "temp_c": 27.1
+  },
+  {
    "hora": "11:00",
-   "chuva_mm": 1.3,
-   "nuvens_pct": 78.0,
-   "temp_c": 26.7
+   "chuva_mm": 0.02,
+   "nuvens_pct": 46.0,
+   "temp_c": 27.7
   },
   {
    "hora": "12:00",
-   "chuva_mm": 1.3,
-   "nuvens_pct": 82.0,
-   "temp_c": 26.9
+   "chuva_mm": 0.02,
+   "nuvens_pct": 32.0,
+   "temp_c": 28.4
   },
   {
    "hora": "13:00",
-   "chuva_mm": 1.3,
-   "nuvens_pct": 85.0,
-   "temp_c": 27.0
+   "chuva_mm": 0.02,
+   "nuvens_pct": 19.0,
+   "temp_c": 28.9
   },
   {
    "hora": "14:00",
-   "chuva_mm": 1.3,
-   "nuvens_pct": 87.0,
-   "temp_c": 26.9
+   "chuva_mm": 0.02,
+   "nuvens_pct": 9.0,
+   "temp_c": 29.3
   },
   {
    "hora": "15:00",
-   "chuva_mm": 1.3,
-   "nuvens_pct": 88.0,
-   "temp_c": 26.8
+   "chuva_mm": 0.02,
+   "nuvens_pct": 4.0,
+   "temp_c": 29.4
   },
   {
    "hora": "16:00",
-   "chuva_mm": 1.35,
-   "nuvens_pct": 87.0,
-   "temp_c": 26.5
+   "chuva_mm": 0.0,
+   "nuvens_pct": 6.0,
+   "temp_c": 29.1
   },
   {
    "hora": "17:00",
-   "chuva_mm": 1.35,
-   "nuvens_pct": 83.0,
-   "temp_c": 26.1
+   "chuva_mm": 0.0,
+   "nuvens_pct": 13.0,
+   "temp_c": 28.6
   },
   {
    "hora": "18:00",
-   "chuva_mm": 1.35,
-   "nuvens_pct": 79.0,
-   "temp_c": 25.5
+   "chuva_mm": 0.0,
+   "nuvens_pct": 24.0,
+   "temp_c": 27.8
   },
   {
    "hora": "19:00",
-   "chuva_mm": 1.35,
-   "nuvens_pct": 75.0,
-   "temp_c": 24.9
+   "chuva_mm": 0.0,
+   "nuvens_pct": 35.0,
+   "temp_c": 27.0
   },
   {
    "hora": "20:00",
-   "chuva_mm": 1.35,
-   "nuvens_pct": 71.0,
-   "temp_c": 24.3
+   "chuva_mm": 0.0,
+   "nuvens_pct": 45.0,
+   "temp_c": 26.2
   },
   {
    "hora": "21:00",
-   "chuva_mm": 1.35,
-   "nuvens_pct": 68.0,
-   "temp_c": 23.9
+   "chuva_mm": 0.0,
+   "nuvens_pct": 51.0,
+   "temp_c": 25.6
   },
   {
    "hora": "22:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 66.0,
-   "temp_c": 23.5
+   "nuvens_pct": 54.0,
+   "temp_c": 25.0
   },
   {
    "hora": "23:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 66.0,
-   "temp_c": 23.2
+   "nuvens_pct": 54.0,
+   "temp_c": 24.4
   }
  ],
  "ultimos_dias": [
@@ -275,10 +275,10 @@
   },
   {
    "data": "2026-12-12",
-   "chuva_mm": 9.7,
+   "chuva_mm": 3.5,
    "fonte": "JMA",
    "temp_max_c": 29.8,
-   "umid_media_pct": 91.0
+   "umid_media_pct": 89.0
   }
  ],
  "features_ausentes": 1,
