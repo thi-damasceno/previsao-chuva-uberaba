@@ -442,11 +442,11 @@
   "data_alvo": "2026-12-14",
   "probabilidade": 0.37,
   "limiar": 0.34,
-  "jma_chuva_mm": 1.2,
+  "jma_chuva_mm": 1.3,
   "rodada_nwp": "previous_day1",
-  "jma_prev1_mm": 1.2,
-  "jma_recente_mm": 1.2,
-  "gerado_em": "2026-12-13T03:16-03:00",
+  "jma_prev1_mm": 1.3,
+  "jma_recente_mm": 1.3,
+  "gerado_em": "2026-12-13T07:16-03:00",
   "previa": true
  }
 ]
