@@ -424,7 +424,9 @@
   "rodada_nwp": "previous_day1",
   "jma_prev1_mm": 17.9,
   "jma_recente_mm": 17.9,
-  "gerado_em": "2026-12-11T23:17-03:00"
+  "gerado_em": "2026-12-11T23:17-03:00",
+  "chuva_obs_mm": 5.6,
+  "choveu": true
  },
  {
   "data_alvo": "2026-12-13",
@@ -435,5 +437,16 @@
   "jma_prev1_mm": 1.7,
   "jma_recente_mm": 1.8,
   "gerado_em": "2026-12-12T23:16-03:00"
+ },
+ {
+  "data_alvo": "2026-12-14",
+  "probabilidade": 0.37,
+  "limiar": 0.34,
+  "jma_chuva_mm": 1.2,
+  "rodada_nwp": "previous_day1",
+  "jma_prev1_mm": 1.2,
+  "jma_recente_mm": 1.2,
+  "gerado_em": "2026-12-13T03:16-03:00",
+  "previa": true
  }
 ]
