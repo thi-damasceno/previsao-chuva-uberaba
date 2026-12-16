@@ -1,9 +1,9 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-15T19:16-03:00",
+ "gerado_em": "2026-12-15T23:17-03:00",
  "data_base": "2026-12-15",
  "data_alvo": "2026-12-16",
- "probabilidade": 0.889,
+ "probabilidade": 0.85,
  "categoria": "Muito provável",
  "limiar": 0.34,
  "vai_chover": true,
@@ -27,13 +27,13 @@
   "chuva_acum_30d_mm": 181.4,
   "dias_medidos_7d": 6,
   "dias_sem_chuva": 2.0,
-  "umid_media_pct": 83.0,
-  "temp_max_c": 32.0
+  "umid_media_pct": 78.0,
+  "temp_max_c": 32.4
  },
  "observacoes": {
-  "fonte_hoje": "JMA",
+  "fonte_hoje": "misto",
   "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-12-15 18:00:00"
+  "ultima_medicao_utc": "2026-12-16 01:00:00"
  },
  "horario_amanha": [
   {
@@ -277,8 +277,8 @@
    "data": "2026-12-15",
    "chuva_mm": 2.3,
    "fonte": "JMA",
-   "temp_max_c": 32.0,
-   "umid_media_pct": 83.0
+   "temp_max_c": 32.4,
+   "umid_media_pct": 78.0
   }
  ],
  "features_ausentes": 1,
