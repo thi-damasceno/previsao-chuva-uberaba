@@ -494,8 +494,7 @@
   "jma_chuva_mm": 0.8,
   "rodada_nwp": "previous_day1",
   "jma_prev1_mm": 0.8,
-  "jma_recente_mm": 0.8,
-  "gerado_em": "2026-12-17T15:16-03:00",
-  "previa": true
+  "jma_recente_mm": 0.3,
+  "gerado_em": "2026-12-17T19:15-03:00"
  }
 ]
