@@ -503,11 +503,11 @@
   "data_alvo": "2026-12-19",
   "probabilidade": 0.827,
   "limiar": 0.34,
-  "jma_chuva_mm": 13.1,
+  "jma_chuva_mm": 12.9,
   "rodada_nwp": "previous_day1",
-  "jma_prev1_mm": 13.1,
-  "jma_recente_mm": 13.1,
-  "gerado_em": "2026-12-18T11:17-03:00",
+  "jma_prev1_mm": 12.9,
+  "jma_recente_mm": 12.9,
+  "gerado_em": "2026-12-18T13:22-03:00",
   "previa": true
  }
 ]
