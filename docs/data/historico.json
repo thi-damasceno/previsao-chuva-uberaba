@@ -597,13 +597,13 @@
  },
  {
   "data_alvo": "2026-12-27",
-  "probabilidade": 0.116,
+  "probabilidade": 0.37,
   "limiar": 0.34,
-  "jma_chuva_mm": 0.3,
+  "jma_chuva_mm": 4.6,
   "rodada_nwp": "previous_day1",
-  "jma_prev1_mm": 0.3,
-  "jma_recente_mm": 0.3,
-  "gerado_em": "2026-12-26T11:18-03:00",
+  "jma_prev1_mm": 4.6,
+  "jma_recente_mm": 4.6,
+  "gerado_em": "2026-12-26T13:31-03:00",
   "previa": true
  }
 ]
