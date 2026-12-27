@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-27T15:16-03:00",
+ "gerado_em": "2026-12-27T19:16-03:00",
  "data_base": "2026-12-27",
  "data_alvo": "2026-12-28",
- "probabilidade": 0.116,
- "categoria": "Improvável",
+ "probabilidade": 0.187,
+ "categoria": "Pouco provável",
  "limiar": 0.34,
  "vai_chover": false,
- "oficial": false,
- "horas_medidas_hoje": 16,
+ "oficial": true,
+ "horas_medidas_hoje": 20,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "rodada_usada": "previous_day1",
@@ -18,89 +18,89 @@
   "chuva_mm": 0.0,
   "horas_chuva": 0.0,
   "nuvens_pct": 17.0,
-  "umid_pct": 53.0,
+  "umid_pct": 52.0,
   "temp_max_c": 36.5
  },
  "condicoes_hoje": {
-  "chuva_mm": 1.0,
+  "chuva_mm": 5.6,
   "chuva_acum_7d_mm": 17.4,
   "chuva_acum_30d_mm": 163.8,
   "dias_medidos_7d": 6,
   "dias_sem_chuva": 2.0,
-  "umid_media_pct": 56.0,
-  "temp_max_c": 35.8
+  "umid_media_pct": 65.0,
+  "temp_max_c": 34.9
  },
  "observacoes": {
-  "fonte_hoje": "JMA",
-  "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2026-12-27 18:00:00"
+  "fonte_hoje": "INMET",
+  "dias_inmet_30d": 30,
+  "ultima_medicao_utc": "2026-12-27 22:00:00"
  },
  "horario_amanha": [
   {
    "hora": "00:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 49.0,
-   "temp_c": 24.5
+   "nuvens_pct": 20.0,
+   "temp_c": 24.6
   },
   {
    "hora": "01:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 57.0,
-   "temp_c": 24.1
+   "nuvens_pct": 19.0,
+   "temp_c": 24.2
   },
   {
    "hora": "02:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 62.0,
+   "nuvens_pct": 17.0,
    "temp_c": 24.0
   },
   {
    "hora": "03:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 63.0,
+   "nuvens_pct": 15.0,
    "temp_c": 24.0
   },
   {
    "hora": "04:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 57.0,
+   "nuvens_pct": 13.0,
    "temp_c": 24.3
   },
   {
    "hora": "05:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 47.0,
+   "nuvens_pct": 10.0,
    "temp_c": 24.9
   },
   {
    "hora": "06:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 34.0,
+   "nuvens_pct": 7.0,
    "temp_c": 25.7
   },
   {
    "hora": "07:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 20.0,
+   "nuvens_pct": 4.0,
    "temp_c": 26.6
   },
   {
    "hora": "08:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 8.0,
-   "temp_c": 27.6
+   "nuvens_pct": 2.0,
+   "temp_c": 27.7
   },
   {
    "hora": "09:00",
    "chuva_mm": 0.0,
    "nuvens_pct": 0.0,
-   "temp_c": 28.6
+   "temp_c": 28.7
   },
   {
    "hora": "10:00",
    "chuva_mm": 0.0,
    "nuvens_pct": 0.0,
-   "temp_c": 29.9
+   "temp_c": 30.0
   },
   {
    "hora": "11:00",
@@ -112,7 +112,7 @@
    "hora": "12:00",
    "chuva_mm": 0.0,
    "nuvens_pct": 0.0,
-   "temp_c": 33.3
+   "temp_c": 33.4
   },
   {
    "hora": "13:00",
@@ -124,7 +124,7 @@
    "hora": "14:00",
    "chuva_mm": 0.0,
    "nuvens_pct": 0.0,
-   "temp_c": 36.1
+   "temp_c": 36.0
   },
   {
    "hora": "15:00",
@@ -171,13 +171,13 @@
   {
    "hora": "22:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 3.0,
+   "nuvens_pct": 4.0,
    "temp_c": 28.5
   },
   {
    "hora": "23:00",
    "chuva_mm": 0.0,
-   "nuvens_pct": 8.0,
+   "nuvens_pct": 11.0,
    "temp_c": 27.9
   }
  ],
@@ -275,13 +275,13 @@
   },
   {
    "data": "2026-12-27",
-   "chuva_mm": 1.0,
-   "fonte": "JMA",
-   "temp_max_c": 35.8,
-   "umid_media_pct": 56.0
+   "chuva_mm": 5.6,
+   "fonte": "INMET",
+   "temp_max_c": 34.9,
+   "umid_media_pct": 65.0
   }
  ],
- "features_ausentes": 1,
+ "features_ausentes": 0,
  "modelo": {
   "treinado_ate": "2026-06-29",
   "fonte": "INMET A568 (medições) + JMA GSM via Open-Meteo (previsão para amanhã)"
