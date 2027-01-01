@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "gerado_em": "2027-01-01T06:55-03:00",
+ "gerado_em": "2027-01-01T07:17-03:00",
  "data_base": "2027-01-01",
  "data_alvo": "2027-01-02",
  "probabilidade": 0.37,
@@ -8,7 +8,7 @@
  "limiar": 0.34,
  "vai_chover": true,
  "oficial": false,
- "horas_medidas_hoje": 5,
+ "horas_medidas_hoje": 6,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "rodada_usada": "previous_day1",
@@ -33,7 +33,7 @@
  "observacoes": {
   "fonte_hoje": "JMA",
   "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2027-01-01 09:00:00"
+  "ultima_medicao_utc": "2027-01-01 10:00:00"
  },
  "horario_amanha": [
   {
