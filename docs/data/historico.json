@@ -669,13 +669,13 @@
  },
  {
   "data_alvo": "2027-01-02",
-  "probabilidade": 0.37,
+  "probabilidade": 0.187,
   "limiar": 0.34,
-  "jma_chuva_mm": 1.6,
+  "jma_chuva_mm": 0.8,
   "rodada_nwp": "previous_day1",
-  "jma_prev1_mm": 1.6,
-  "jma_recente_mm": 1.6,
-  "gerado_em": "2027-01-01T07:17-03:00",
+  "jma_prev1_mm": 0.8,
+  "jma_recente_mm": 0.8,
+  "gerado_em": "2027-01-01T11:17-03:00",
   "previa": true
  }
 ]
