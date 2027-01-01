@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "gerado_em": "2026-12-31T20:43-03:00",
+ "gerado_em": "2026-12-31T23:16-03:00",
  "data_base": "2026-12-31",
  "data_alvo": "2027-01-01",
  "probabilidade": 0.116,
@@ -27,13 +27,13 @@
   "chuva_acum_30d_mm": 163.4,
   "dias_medidos_7d": 6,
   "dias_sem_chuva": 3.0,
-  "umid_media_pct": 66.0,
+  "umid_media_pct": 68.0,
   "temp_max_c": 33.5
  },
  "observacoes": {
   "fonte_hoje": "INMET",
   "dias_inmet_30d": 30,
-  "ultima_medicao_utc": "2026-12-31 23:00:00"
+  "ultima_medicao_utc": "2027-01-01 02:00:00"
  },
  "horario_amanha": [
   {
@@ -278,7 +278,7 @@
    "chuva_mm": 0.2,
    "fonte": "INMET",
    "temp_max_c": 33.5,
-   "umid_media_pct": 66.0
+   "umid_media_pct": 68.0
   }
  ],
  "features_ausentes": 0,
