@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "gerado_em": "2027-01-01T19:15-03:00",
+ "gerado_em": "2027-01-01T23:16-03:00",
  "data_base": "2027-01-01",
  "data_alvo": "2027-01-02",
  "probabilidade": 0.116,
  "categoria": "Improvável",
  "limiar": 0.34,
  "vai_chover": false,
- "oficial": false,
- "horas_medidas_hoje": 18,
+ "oficial": true,
+ "horas_medidas_hoje": 22,
  "horas_min_oficial": 20,
  "jma_amanha": {
   "rodada_usada": "previous_day1",
@@ -31,9 +31,9 @@
   "temp_max_c": 34.7
  },
  "observacoes": {
-  "fonte_hoje": "misto",
-  "dias_inmet_30d": 29,
-  "ultima_medicao_utc": "2027-01-01 22:00:00"
+  "fonte_hoje": "INMET",
+  "dias_inmet_30d": 30,
+  "ultima_medicao_utc": "2027-01-02 02:00:00"
  },
  "horario_amanha": [
   {
@@ -276,7 +276,7 @@
   {
    "data": "2027-01-01",
    "chuva_mm": 0.0,
-   "fonte": "JMA",
+   "fonte": "INMET",
    "temp_max_c": 34.7,
    "umid_media_pct": 61.0
   }
