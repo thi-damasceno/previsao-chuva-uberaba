@@ -665,7 +665,9 @@
   "rodada_nwp": "previous_day1",
   "jma_prev1_mm": 0.0,
   "jma_recente_mm": 0.0,
-  "gerado_em": "2026-12-31T23:16-03:00"
+  "gerado_em": "2026-12-31T23:16-03:00",
+  "chuva_obs_mm": 0.0,
+  "choveu": false
  },
  {
   "data_alvo": "2027-01-02",
@@ -676,5 +678,16 @@
   "jma_prev1_mm": 0.0,
   "jma_recente_mm": 0.0,
   "gerado_em": "2027-01-01T23:16-03:00"
+ },
+ {
+  "data_alvo": "2027-01-03",
+  "probabilidade": 0.412,
+  "limiar": 0.34,
+  "jma_chuva_mm": 8.1,
+  "rodada_nwp": "previous_day1",
+  "jma_prev1_mm": 8.1,
+  "jma_recente_mm": 8.1,
+  "gerado_em": "2027-01-02T03:16-03:00",
+  "previa": true
  }
 ]
